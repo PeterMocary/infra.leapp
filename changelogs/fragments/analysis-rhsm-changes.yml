@@ -1,0 +1,7 @@
+---
+breaking_changes:
+  - >-
+    analysis - registering with Satellite activation keys during analysis,
+    including the post-analysis registration and RHEL 6, now requires
+    ``leapp_analysis_allow_rhsm_changes: true``. Without it, the role fails
+    before it changes the host.
